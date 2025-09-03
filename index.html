@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Caffè</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80') no-repeat center center fixed;
+            background-size: cover;
+        }
+        .menu-bar {
+            display: flex;
+            background: rgba(30, 30, 30, 0.85);
+            color: #fff;
+            padding: 30px 0 0 0;
+            justify-content: left;
+        }
+        .menu-item {
+            flex: 1;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 2em;
+            cursor: pointer;
+            position: relative;
+        }
+        .active {
+            border: 2px solid #ffe580;
+            border-radius: 4px;
+            color: #bbeefc;
+        }
+        .active::after {
+            content: "";
+            display: block;
+            margin: 6px auto 0 auto;
+            width: 80px;
+            border-bottom: 4px solid #bbeefc;
+        }
+        .content {
+            display: flex;
+            background: none;
+            margin: 40px;
+        }
+        .img-box {
+            width: 220px;
+            height: 180px;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .details {
+            background: rgba(30, 30, 30, 0.85);
+            color: #fff;
+            padding: 32px;
+            margin-left: -8px;
+            border-radius: 0 10px 10px 0;
+            min-width: 380px;
+        }
+        .details h2 {
+            margin: 0 0 10px 0;
+            font-size: 2em;
+            font-weight: bold;
+            color: #fff;
+        }
+        .price {
+            float: right;
+            font-size: 1.6em;
+            color: #bbeefc;
+            font-weight: bold;
+        }
+        .description {
+            margin-top: 25px;
+            font-size: 1.15em;
+            color: #bbeefc;
+        }
+        @media (max-width: 700px) {
+            .content { flex-direction: column; }
+            .img-box { width: 100%; margin-bottom: 16px;}
+            .details { margin-left: 0; min-width: 0;}
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-bar">
+        <div class="menu-item">Pizze</div>
+        <div class="menu-item">Dolci</div>
+        <div class="menu-item active">Bevande</div>
+    </div>
+    <div class="content">
+        <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80" alt="Caffè Espresso">
+        </div>
+        <div class="details">
+            <h2>
+              Caffè Espresso
+              <span class="price">€2.50</span>
+            </h2>
+            <div class="description">
+                Miscela arabica di qualità superiore.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
